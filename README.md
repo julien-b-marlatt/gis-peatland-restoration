@@ -5,7 +5,7 @@ Combining vector (land cover) and raster (elevation) data to identify favorable 
 Data available upon request
 
 ## Tools Used
-* ArcGID Pro
+* ArcGIS Pro
 
 ## Methodology
 * Created new ploygon shapefile to identify an area of interest (AOI)
